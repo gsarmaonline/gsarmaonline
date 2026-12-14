@@ -15,8 +15,8 @@ I write about performance engineering, scalable infrastructure, and software on 
 - [kycapp](https://github.com/gsarmaonline/kycapp) — 129 commits, +26,866 / -6,327
 - [localisprod-v2](https://github.com/gsarmaonline/localisprod-v2) — 104 commits, +13,784 / -1,485
 - [tennis-coach](https://github.com/gsarmaonline/tennis-coach) — 90 commits, +10,418 / -6,545
+- [minikloud](https://github.com/gsarmaonline/minikloud) — 74 commits, +14,818 / -1,331
 - [marketview](https://github.com/gsarmaonline/marketview) — 72 commits, +86,951 / -11,957
-- [minikloud](https://github.com/gsarmaonline/minikloud) — 71 commits, +13,356 / -1,325
 - [nvim](https://github.com/gsarmaonline/nvim) — 57 commits, +8,591 / -1,171
 - [cronny](https://github.com/gsarmaonline/cronny) — 53 commits, +24,996 / -784
 - [infrastructure](https://github.com/gsarmaonline/infrastructure) — 38 commits, +1,313 / -1,425
